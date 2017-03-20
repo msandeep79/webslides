@@ -12,10 +12,10 @@
     "presentation",
     "css"
   ],
-  "author": "Jose Luís Antúnez <jlantunez@gmail.com>",
+  "author": "Jose Lu\u00eds Ant\u00fanez <jlantunez@gmail.com>",
   "contributors": [
     {
-      "name": "Luís Sacristán"
+      "name": "Lu\u00eds Sacrist\u00e1n"
     },
     {
       "name": "Antonio Laguna",
@@ -43,10 +43,10 @@
   },
   "scripts": {
     "prebuild": "rimraf static/js/webslide*",
-    "build": "npm-run-all --parallel build:*",
-    "build:main": "webpack",
-    "build:main.min": "webpack --output-filename [name].min.js -p",
-    "dev": "webpack-dev-server"
+    "build": "node init && npm-run-all --parallel build:*",
+    "build:main": "node init && webpack",
+    "build:main.min": "node init && webpack --output-filename [name].min.js -p",
+    "dev": "node init && webpack-dev-server"
   },
   "babel": {
     "presets": [
